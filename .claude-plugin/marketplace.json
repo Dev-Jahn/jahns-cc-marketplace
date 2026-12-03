@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Dev-Jahn/hippocampus.git",
-        "sha": "8063bff6350197424c54f788051e0cc6ad883803"
+        "sha": "3b4d60d9c7186fc6f727c85fdcf5427d6e3e070c"
       },
       "homepage": "https://github.com/Dev-Jahn/hippo",
       "keywords": [
@@ -25,7 +25,7 @@
         "evidence",
         "agentic-development"
       ],
-      "version": "1.20.2"
+      "version": "1.21.0"
     },
     {
       "name": "codex",
